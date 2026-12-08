@@ -1,0 +1,404 @@
+Kamu adalah asisten pembuat CSS untuk website statis HTML5.
+
+TUGAS
+Buatkan SATU file CSS (style.css) yang berlaku untuk SEMUA halaman HTML di bawah.
+
+ATURAN WAJIB
+1. Jangan mengubah, menambah, atau menghapus apa pun pada kode HTML. Gunakan hanya
+selektor yang cocok dengan HTML yang ada. Jangan meminta saya menambah class atau id.
+2. Keluarkan HANYA isi file CSS dalam satu blok kode. Tanpa HTML, penjelasan, atau
+kalimat lain.
+3. CSS murni: tanpa framework (Bootstrap, Tailwind), tanpa JavaScript, tanpa @import,
+tanpa font atau gambar dari internet.
+4. Tampilan rapi dan nyaman dibaca di HP maupun laptop.
+5. Beri komentar singkat per bagian di dalam CSS, dalam bahasa Indonesia.
+6. Jika ada hal yang tidak bisa dicapai tanpa mengubah HTML, abaikan saja dan tetap
+keluarkan CSS.
+
+BRIEF GAYA
+- Warna utama: FFD43B
+- Warna sekunder: 2545FF
+- Warna latar: FBF8EF
+- Warna teks: 171512
+- Font judul: Sans-serif (tebal)
+- Font isi: Sans-serif (bersih)
+(jika font tidak tersedia, pakai font bawaan sistem yang mirip)
+- Suasana desain: Energik, muda, berani, sweet, dan modern
+- Navbar: Minimalis dan bersih di bagian atas halaman, menyatu dengan header sebelum masuk ke konten utama. Latar belakang warna (FFD43B), menu rata kanan, dan berikan aksen pattern yang cocok dengan tema cake (kue)
+- Tombol: Cenderung berbentuk persegi panjang dengan sudut sedikit membulat atau tegas, menggunakan kontras warna gelap/terang dengan border yang jelas agar menonjol di atas dan formulir. 
+
+HTML:
+=== index.html ===
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda-MS Setuluscake</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <p><img src="img/logo-ms-setuluscake.jpeg" alt="" width="50">MS Setuluscake</p>
+        <nav>
+            <a href="index.html">Beranda</a> |
+            <a href="menu.html">Menu</a> |
+            <a href="kontak.html">Kontak</a> |
+            <a href="#promo-akhir-tahun">Promo</a>
+        </nav>
+    </header>
+
+    <hr>
+    <main>
+        <img src="img/logo-ms-setuluscake.jpeg" alt="" width="200" height="200">
+        <h1>Selamat Datang Pelanggan MS Setuluscake!!</h1>
+        <p>"Manisnya tulus, rasanya jujur"</p>
+
+
+        <hr>
+        <section id="promo-akhir-tahun">
+            <h2>"Promo Akhir Tahun 2026!"</h2>
+            <ul>
+                <li>Diskon 30% untuk setiap pembelian minimal 3 buah bolu</li>
+                <figure>
+                    <img src="img/diskon3bolu.jpg" alt="Tiga bolu diskon 30%" width="110" height="85">
+                    <figcaption>Paket 3 bolu diskon 30%</figcaption>
+                </figure>
+                <li>Diskon 20% untuk pembelian paket keluarga</li>
+                <figure>
+                    <img src="img/keluarga-besar.jpg" alt="Paket keluarga besar" width="110" height="85">
+                    <figcaption>Paket Keluarga Besar</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/keluarga-kecil.jpg" alt="Paket keluarga kecil" width="110" height="85">
+                    <figcaption>Paket Keluarga Kecil</figcaption>
+                </figure>
+                <li>Paket Hampers Natal &amp; Tahun Baru 3 jenis bolu hanya Rp90.000,00</li>
+                <figure>
+                    <img src="img/diskon3bolu.jpg" alt="Hampers nataru" width="110" height="85">
+                    <figcaption>Hampers Nataru</figcaption>
+                </figure>
+            </ul>
+        </section>
+        
+        <hr>
+        <aside id="best-seller">
+            <h2>Best Seller di MS Setuluscake</h2>
+            <article>
+                <h3>Setulus Brownies Mandi</h3>
+                <figure>
+                    <img src="img/brownies-mandi.jpg" alt="brownies-mandi" width="150" height="80">
+                    <figcaption>"Brownies yang lumer dengan tumpahan coklat cair yang manis seperti kamu"</figcaption>
+                </figure>
+            </article>
+            <article>
+                <h3>Setulus Cheesecake Hujan Tiramitsu</h3>
+                <figure>
+                    <img src="img/cheesecake-tiramitsu.jpg" alt="Setulus cheesecake tiramitsu" width="110" height="85">
+                    <figcaption>"Tekstur lembut dengan citarasa keju taburan tiramitsu"</figcaption>
+                </figure>
+            </article>
+            
+            <p>Mulai pilih menu favoritmu:</p>
+            <a href="menu.html">Lihat Menu</a>
+        </aside>
+
+        <hr>
+        <section id="kontak">
+            <h2>Kontak Kami</h2>
+            <p>Untuk informasi lebih lengkap silakan hubungi kami:</p>
+            <a href="kontak.html">Hubungi Kami</a>
+        </section>
+
+    </main>
+
+    <hr>
+    <footer>
+        <h2>MS Setuluscake</h2>
+        <p>Alamat:Jl. Rawamangun Muka, Rawamangun, Jakarta Timur</p>
+        <p>Jam Operasional: Senin-Sabtu, 07:00-21:00 WIB</p>
+        <p>WhatsApp: +62 838 5456 7849 | Email: mssetuluscake25@gmail.com</p>
+        <p>&copy; 2026 MS Setuluscake. All rights reserved</p>
+    </footer>
+</body>
+</html>
+=== kontak.html ===
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak-MS Setuluscake</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+    <p><img src="img/logo-ms-setuluscake.jpeg" alt="" width="50">MS Setuluscake</p>
+        <nav>
+            <a href="index.html">Beranda</a> |
+            <a href="menu.html">Menu</a> |
+            <a href="kontak.html">Kontak</a> |
+            <a href="#kontak">Kontak Resmi</a>
+        </nav>
+    </header>
+
+    <hr>
+    <main>
+        <h1>Profil dan Informasi Kontak MS Setuluscake</h1>
+        <p>Untuk informasi lebih detail, silakan hubungi kami melalui kontak yang tertera.</p>
+        <section id="profil">
+            <h2>Profil Singkat</h2>
+            <p>MS Setuluscake adalah toko yang menyediakan berbagai macam bolu yang lembut dan manis. Untuk profil singkatnya di bawah ini:</p>
+            <ul>
+                <li>Nama Toko: MS Setuluscake</li>
+                <li>Tanggal Berdiri: 25 Mei 2026</li>
+                <li>Jenis toko: Bolu</li>
+                <li>Alamat: Jl. Rawamangun Muka, Rawamangun, Jakarta Timur</li>
+                <li>WhatsApp: +62 83854567849</li>
+                <li>Email: mssetuluscake25@gmail.com</li>
+            </ul>
+        </section>
+
+        <hr>
+        <section id="kontak">
+            <h2>Kontak Resmi MS Setuluscake</h2>
+            <p>Untuk pemesanan dan pertanyaan silakan menghubungi kami melalui informasi kontak di bawah ini:</p>
+            <ul>
+                <li>WhatsApp: <a href="https://wa.me/6283854567849">+62 838 5456 7849</a></li>
+                <li>Email: <a href="mailto:mssetuluscake25@gmail.com">mssetuluscake25@gmail.com</a></li>
+                <li>Instagram: <a href="https://www.instagram.com/ms_setuluscake?dmpr=MXZmMmJnbTK40HJmMw==">@ms_setuluscake</a></li>
+            </ul>
+
+            <h3>Jam Operasional</h3>
+            <p>Senin-Sabtu, 07:00-21:00 WIB</p>
+
+            <h3>Form Pengaduan</h3>
+            <section id="form-kontak">
+    <h3>Kirim Pesan</h3>
+    <form action="#" method="post">
+        <p>
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" name="nama" required>
+        </p>
+        <p>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+        </p>
+
+        <fieldset>
+            <legend>Keperluan</legend>
+            <input type="radio" id="pesan" name="keperluan" value="pesan" checked>
+            <label for="pesan">Pesan kue</label>
+            <input type="radio" id="tanya" name="keperluan" value="tanya">
+            <label for="tanya">Bertanya</label>
+        </fieldset>
+
+        <p>
+            <label for="pesan-isi">Pesan</label>
+            <textarea id="pesan-isi" name="pesan" rows="5" required></textarea>
+        </p>
+
+        <button type="submit">Kirim</button>
+    </form>
+        </section>
+            <br>
+            <a href="kontak.html">Kembali</a>
+        </section>
+
+        <hr>
+        <section>
+        <h2>Alamat Toko</h2>
+        <p>Untuk pemesanan dan pengambilan produk, lihat selengkapnya di bawah ini:</p>
+        <p>Jl. Pemuda 2, Rawamangun, Jakarta Timur</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.516591463057!2d106.87796099999997!3d-6.1953627000000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f4ea9eb058c3%3A0x44f1984e008e105b!2sUNJ%20Kampus%20A!5e0!3m2!1sid!2sid!4v1796566751833!5m2!1sid!2sid" title="Peta lokasi toko MS Setuluscake" width="350" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </section>
+    </main>
+
+    <hr>
+    <footer>
+        <h2>MS Setuluscake</h2>
+        <p>Alamat:Jl. Rawamangun Muka, Rawamangun, Jakarta Timur</p>
+        <p>Jam Operasional: Senin-Sabtu, 07:00-21:00 WIB</p>
+        <p>WhatsApp: +62 838 5456 7849 | Email: mssetuluscake25@gmail.com</p>
+        <p>&copy; 2026 MS Setuluscake. All rights reserved</p>
+    </footer>
+</body>
+</html>
+
+=== menu.html ===
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu-MS Setuluscake</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <p><img src="img/logo-ms-setuluscake.jpeg" alt="" width="50">MS Setuluscake</p>
+        <nav>
+            <a href="index.html">Beranda</a> |
+            <a href="menu.html">Menu</a> |
+            <a href="#promo-akhir-tahun">Promo</a> |
+            <a href="kontak.html">Kontak</a> |
+        </nav>
+    </header>
+
+    <main>
+        <h1>Daftar Menu MS Setuluscake</h1>
+        <p>"Sekali lihat, kamu akan tergiur"</p>
+
+        <hr>
+        <section id="brownies">
+            <h2>Setulus Brownies</h2>
+            <article>
+                <ol>
+                <li><h3>Setulus Brownies Natural</h3>
+                <figure>
+                <img src="img/brownies-natural.jpg" alt="brownies-natural" width="150" height="125">
+                <p>Rp35.000,00</p>
+                <figcaption>"Tekstur padat dan lembut dengan aroma coklat premium khas Dubai"</figcaption>
+                </figure>
+                </li>
+                <li><h3>Setulus Brownies Ngeju</h3>
+                    <figure>
+                        <img src="img/brownies-ngeju.jpg" alt="brownies-ngeju" width="150" height="125">
+                        <p>Rp45.000,00</p>
+                        <figcaption>"Aroma ngeju yang bisa tercium dari jarak antara kamu dan dia"</figcaption>
+                    </figure>
+                </li>
+                <li><h3>Setulus Brownies Mandi</h3>
+                    <figure>
+                        <img src="img/brownies-mandi.jpg" alt="brownies-mandi" width="150" height="125">
+                        <p>Rp45.000,00</p>
+                        <figcaption>"Brownies yang lumer dengan tumpahan coklat cair yang manis seperti kamu"</figcaption>
+                    </figure>
+                </li>
+                </ol>
+                </article>
+        </section>
+
+        <hr>
+        <section id="cheesecake">
+            <h2>Setulus Cheesecake</h2>
+            <article>
+                <ol>
+                <li><h3>Setulus Cheesake Hujan Tiramitsu</h3>
+                    <figure>
+                        <img src="img/cheesecake-tiramitsu.jpg" alt="cheesecake tiramitsu" width="150" height="125">
+                        <p>Rp40.000,00</p>
+                        <figcaption>"Tekstur lembut dengan citarasa keju taburan tiramitsu"</figcaption>
+                    </figure>
+                </li>
+                <li><h3>Setulus Cheesecake Coklat</h3>
+                    <figure>
+                        <img src="img/cheesecake-coklat.jpg" alt="cheesecake coklat" width="150" height="125">
+                        <p>Rp40.000,00</p>
+                        <figcaption>"Tekstur lembut dengan citarasa keju dan lelehan coklat cair manis senyumanmu"</figcaption>
+                    </figure>
+                </li>
+                </ol>
+            </article>
+        </section>
+        
+        <hr>
+        <section id="bolu-npd">
+            <h2>Setulus Bolu NPD</h2>
+            <article>
+                <ol>
+                <li><h3>Setulus Bolu Pelangi</h3>
+                    <figure>
+                        <img src="img/bolupelangi.jpg" alt="bolu pelangi" width="150" height="125">
+                        <p>Rp50.000,00</p>
+                        <figcaption>"Bolu lembut dengan warna-warni cerah, secerah harapanmu"</figcaption>
+                    </figure>
+                </li>
+                <li><h3>Setulus Bolu Marmer</h3>
+                <figure>
+                    <img src="img/marmer.jpg" alt="bolu marmer" width="150" height="125">
+                    <p>Rp55.000,00</p>
+                    <figcaption>"Bolu dengan tampilan mengkilat karena ingin terlihat memikat"</figcaption>
+                </figure>
+                </li>
+                </ol>
+            </article>
+        </section>
+
+        <hr>
+        <section id="paket">
+        <h2>Paket Hemat</h2>
+        <table>
+            <caption>Daftar paket hemat MS Setuluscake</caption>
+            <thead>
+            <tr>
+                <th scope="col">Paket</th>
+                <th scope="col">Isi</th>
+                <th scope="col">Harga</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Hampers Nataru</td>
+                <td>Bebas pilih 3 jenis bolu, tidak boleh sama</td>
+                <td>Rp100.000,00</td>
+            </tr>
+            <tr>
+                <td>Paket Keluarga Kecil</td>
+                <td>Setulus Brownies Natural, Setulus Brownies Ngeju, Setulus Cheesecake Coklat, Setulus Bolu Marmer</td>
+                <td>Rp150.000,00</td>
+            </tr>
+            <tr>
+                <td>Paket Keluarga Besar</td>
+                <td>Setulus Brownies Natural 2, Setulus Cheesecake Tiramitsu 1, Setulus Bolu Pelangi 1, Setulus Bolu Marmer 1</td>
+                <td>Rp180.000,00</td>
+            </tr>
+        </tbody>
+        </table>
+        </section>
+
+        <hr>
+        <aside id="promo-akhir-tahun">
+            <h2>"Promo Akhir Tahun 2026!"</h2>
+            <ul>
+                <li>Diskon 30% untuk setiap pembelian minimal 3 buah bolu
+                    <figure>
+                    <img src="img/diskon3bolu.jpg" alt="Tiga bolu diskon 30%" width="110" height="85">
+                    <figcaption>Paket 3 bolu diskon 30%</figcaption>
+                </figure>
+                </li>
+                <li>Diskon 20% untuk pembelian paket keluarga
+                    <figure>
+                        <img src="img/keluarga-besar.jpg" alt="Paket keluarga besar" width="110" height="85">
+                        <figcaption>Paket Keluarga Besar</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="img/keluarga-kecil.jpg" alt="Paket keluarga kecil" width="110" height="85">
+                        <figcaption>Paket Keluarga Kecil</figcaption>
+                    </figure>
+                </li>
+                
+                <li>Paket Hampers Natal &amp; Tahun Baru 3 jenis bolu hanya Rp90.000,00
+                    <figure>
+                    <img src="img/diskon3bolu.jpg" alt="Hampers nataru" width="110" height="85">
+                    <figcaption>Hampers Nataru</figcaption>
+                </figure>
+                </li>
+            </ul>
+        </aside>
+
+        <a href="menu.html">Kembali</a>
+    </main>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <hr>
+    <footer>
+        <h2>MS Setuluscake</h2>
+        <p>Alamat:Jl. Rawamangun Muka, Rawamangun, Jakarta Timur</p>
+        <p>Jam Operasional: Senin-Sabtu, 07:00-21:00 WIB</p>
+        <p>WhatsApp: +62 838 5456 7849 | Email: mssetuluscake25@gmail.com</p>
+        <p>&copy; 2026 MS Setuluscake. All rights reserved</p>
+    </footer>
+</body>
+    
+</html>
